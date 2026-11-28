@@ -8,56 +8,101 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Deep Sovereign Navy & Slate
-        brand: {
-          950: '#090D16', // Deep Obsidian Canvas
-          900: '#0F2942', // Deep Oxford / Prussian Navy
-          850: '#13283E',
-          800: '#1E293B', // Slate Charcoal
-          700: '#334155',
-          600: '#475569',
-          500: '#64748B',
-          400: '#94A3B8',
-          300: '#CBD5E1',
-          200: '#E2E8F0',
-          100: '#F1F5F9',
-          50: '#F8FAFC',
+        // Governlia-inspired Institutional Design Tokens (Light + Dark, WCAG AA verified)
+        primary: {
+          DEFAULT: '#1D6EC9',
+          hover: '#175BA8',
+          active: '#124A8A',
+          soft: '#EBF4FD',
+          'dark-soft': '#16283F',
+          'on-dark': '#5AA3F8',
         },
-        // Refined Authoritative Amber/Bronze (Swiss Legal & Risk Accent)
-        accent: {
-          900: '#78350F',
-          800: '#92400E',
-          700: '#B45309', // Primary Muted Bronze / Amber in Light Mode
-          600: '#D97706', // High-contrast Accent in Dark Mode
-          500: '#F59E0B',
-          400: '#FBBF24',
-          300: '#FCD34D',
-          200: '#FDE68A',
-          100: '#FEF3C7',
-          50: '#FFFBEB',
-        },
-        // Institutional Neutrals
-        surface: {
+        secondary: {
+          DEFAULT: '#222222',
+          hover: '#111111',
           light: '#FFFFFF',
-          canvas: '#F8F9FA',
-          subtle: '#F1F5F9',
-          border: '#E2E8F0',
-          dark: '#090D16',
-          darkcard: '#111827',
-          darksubtle: '#0D1522',
-          darkborder: '#1E293B',
+          dark: '#181B20',
+        },
+        ink: {
+          DEFAULT: '#222222',
+          dark: '#F3F4F6',
+          secondary: '#525866',
+          'secondary-dark': '#9CA3AF',
+          muted: '#666666',
+          'muted-dark': '#94A3B8',
+          subtle: '#6A707C',
+          'subtle-dark': '#8B93A1',
+          inverse: '#FFFFFF',
+        },
+        muted: {
+          DEFAULT: '#F4F4F4',
+          dark: '#1A1D22',
+          watermark: '#F6F6F6',
+          'watermark-dark': '#1E2229',
+        },
+        border: {
+          DEFAULT: '#E5E7EB',
+          subtle: '#ECEEEF',
+          strong: '#D1D5DB',
+          dark: '#2A2F37',
+          'dark-subtle': '#1F242B',
+        },
+        // Company logo palette (reference only — do not force into UI tokens)
+        logo: {
+          teal: '#026058',
+          charcoal: '#2A2A2A',
+          grey: '#4B4B4B',
+        },
+        // Surface tokens
+        surface: {
+          canvas: '#FFFFFF',
+          'canvas-dark': '#111111',
+          subtle: '#F4F4F4',
+          'subtle-dark': '#1A1D22',
+          card: '#FFFFFF',
+          'card-dark': '#181B20',
+          elevated: '#FFFFFF',
+          'elevated-dark': '#222222',
+          topbar: '#111111',
+          footer: '#222222',
+          'footer-dark': '#0A0B0E',
         }
       },
       fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
-        heading: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+        sans: ['"Arimo"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
+        heading: ['"Arimo"', 'system-ui', 'sans-serif'],
+        serif: ['"Merriweather"', 'Georgia', 'serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+      },
+      borderRadius: {
+        none: '0px',
+        xs: '2px',
+        pill: '22.5px',
+      },
+      maxWidth: {
+        container: '1350px',
+      },
+      spacing: {
+        section: '7.5rem',
+        'section-sm': '5rem',
+        gutter: '1.875rem',
+      },
+      transitionTimingFunction: {
+        governlia: 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+      keyframes: {
+        marquee: {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
+        },
+      },
+      animation: {
+        marquee: 'marquee 40s linear infinite',
       },
       boxShadow: {
-        'subtle': '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
-        'card': '0 1px 3px 0 rgba(15, 23, 42, 0.08), 0 1px 2px -1px rgba(15, 23, 42, 0.08)',
-        'card-dark': '0 4px 12px -2px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.08)',
-        'modal': '0 20px 25px -5px rgba(0, 0, 0, 0.25), 0 8px 10px -6px rgba(0, 0, 0, 0.2)',
+        'governlia-card': '0 10px 21.25px 3.75px rgba(0, 0, 0, 0.06)',
+        'governlia-card-dark': '0 10px 24px 0 rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08)',
+        'sticky-header': '0 0 15px 0 rgba(0, 0, 0, 0.1)',
       }
     },
   },

@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#0F3D30"/>
-  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#10B981" stroke-width="2" stroke-opacity="0.3" fill="none"/>
-  <text x="32" y="41" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="900" letter-spacing="1.5" fill="#FFFFFF" text-anchor="middle">AMS</text>
-</svg>

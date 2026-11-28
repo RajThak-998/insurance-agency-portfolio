@@ -1,0 +1,110 @@
+{
+  "governlia": {
+    "title": "Governlia Government HTML Template",
+    "h1Text": "Hotels, Restaurants, Attractions & More Places.",
+    "h1Styles": {
+      "fontFamily": "Arimo, sans-serif",
+      "fontSize": "70px",
+      "fontWeight": "400",
+      "lineHeight": "74px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(255, 255, 255)",
+      "boxShadow": "none"
+    },
+    "navStyles": {
+      "fontFamily": "Arimo, sans-serif",
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "lineHeight": "30px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(255, 255, 255)",
+      "boxShadow": "none"
+    },
+    "heroStyles": {
+      "fontFamily": "Arimo, sans-serif",
+      "fontSize": "24px",
+      "fontWeight": "400",
+      "lineHeight": "34px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(255, 255, 255)",
+      "boxShadow": "none"
+    },
+    "buttonStyles": {
+      "fontFamily": "Arimo, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(41, 130, 229)",
+      "padding": "16px 66px 16px 33px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(255, 255, 255)",
+      "boxShadow": "none"
+    },
+    "secondaryButtonStyles": {
+      "fontFamily": "Arimo, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(34, 34, 34)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "padding": "16px 66px 16px 33px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(34, 34, 34)",
+      "boxShadow": "none"
+    },
+    "h2Styles": {
+      "fontFamily": "Arimo, sans-serif",
+      "fontSize": "50px",
+      "fontWeight": "400",
+      "lineHeight": "56px",
+      "letterSpacing": "normal",
+      "color": "rgb(34, 34, 34)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "padding": "0px 0px 45px 0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(34, 34, 34)",
+      "boxShadow": "none"
+    },
+    "bodyStyles": {
+      "fontFamily": "Arimo, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(34, 34, 34)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(34, 34, 34)",
+      "boxShadow": "none"
+    },
+    "footerStyles": {
+      "fontFamily": "Arimo, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "letterSpacing": "normal",
+      "color": "rgba(255, 255, 255, 0.6)",
+      "backgroundColor": "rgb(34, 34, 34)",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px none rgb(34, 34, 34)",
+      "boxShadow": "none"
+    }
+  }
+}

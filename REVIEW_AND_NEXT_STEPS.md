@@ -1,3 +1,4 @@
+> Historical document, superseded by README.md.
 # Autocratic Management Services Private Limited
 ## Brand Color System & Technical Review Guide
 

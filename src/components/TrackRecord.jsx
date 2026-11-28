@@ -1,174 +1,235 @@
-import React, { useState, useEffect, useRef } from 'react';
-import { 
-  ChevronLeft, 
-  ChevronRight, 
-  Award, 
-  ArrowRight
+import React, { useState, useEffect } from 'react';
+import {
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  MapPin,
+  Pause,
+  Play,
+  ShieldCheck,
 } from 'lucide-react';
+import { SAMPLE_CASE_STUDIES } from '../data/companyData';
+import { Button, Container, SectionHeading } from './ui';
 
-const TRACK_RECORDS = [
-  {
-    id: 'case-arson',
-    image: '/images/ams-slide-commercial.webp',
-    title: 'High-Quantum Warehouse Stock Reconciliation & Loss Mitigation',
-    desc: 'Physical inventory audit uncovered discrepancies between physical charred stock counts and claimed balance sheet ledgers, protecting the insurer from fabricated catastrophic loss.',
-  },
-  {
-    id: 'case-collision',
-    image: '/images/ams-slide-motor.webp',
-    title: 'Court-Defensible Collision Scene Reconstruction & MACT Defense',
-    desc: 'On-scene laser telemetry, point-of-impact analysis, and RTO vehicle registration corroboration creating unbroken chain of custody under the Indian Evidence Act.',
-  },
-  {
-    id: 'case-hospital',
-    image: '/images/ams-slide-hospital.webp',
-    title: 'Bedside Patient Scrutiny & Phantom Billing Detection',
-    desc: 'Surprise bedside IPD verification, admission register audits, and treating doctor cross-examination eliminating inflated pharmacy bills for health underwriters.',
-  },
-  {
-    id: 'case-key',
-    image: '/images/ams-service-fraud.webp',
-    title: 'Duplicate Key Metallurgy & Staged Theft Diagnostics',
-    desc: 'High-precision optical lab analysis of key tumblers unmasked duplicate cuts and organized theft rackets, resulting in clean claims repudiation.',
-  },
-  {
-    id: 'case-command',
-    image: '/images/ams-about-consultation.webp',
-    title: 'Trusted by Premier Life, Health & General Underwriters',
-    desc: 'Centralized operations directing full-time internal investigators with zero sub-contracting and court-defensible evidentiary dossiers.',
-  }
-];
+export default function TrackRecord() {
+  const [activeIdx, setActiveIdx] = useState(0);
+  const [isHoverPaused, setIsHoverPaused] = useState(false);
+  const [isUserPaused, setIsUserPaused] = useState(false);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
 
-export default function TrackRecord({ onOpenTriageModal }) {
-  const [currentSlide, setCurrentSlide] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
-  const timerRef = useRef(null);
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.matchMedia) return undefined;
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => setPrefersReducedMotion(mq.matches);
+    update();
+    mq.addEventListener('change', update);
+    return () => mq.removeEventListener('change', update);
+  }, []);
 
-  const nextSlide = () => {
-    setCurrentSlide((prev) => (prev + 1) % TRACK_RECORDS.length);
+  const nextCase = () => {
+    setActiveIdx((prev) => (prev + 1) % SAMPLE_CASE_STUDIES.length);
   };
 
-  const prevSlide = () => {
-    setCurrentSlide((prev) => (prev - 1 + TRACK_RECORDS.length) % TRACK_RECORDS.length);
+  const prevCase = () => {
+    setActiveIdx(
+      (prev) => (prev - 1 + SAMPLE_CASE_STUDIES.length) % SAMPLE_CASE_STUDIES.length
+    );
   };
 
   useEffect(() => {
-    if (!isPaused) {
-      timerRef.current = setInterval(() => {
-        nextSlide();
-      }, 5500);
-    }
-    return () => {
-      if (timerRef.current) clearInterval(timerRef.current);
-    };
-  }, [isPaused, currentSlide]);
+    if (prefersReducedMotion || isHoverPaused || isUserPaused) return undefined;
+    const timer = setInterval(() => {
+      setActiveIdx((prev) => (prev + 1) % SAMPLE_CASE_STUDIES.length);
+    }, 6500);
+    return () => clearInterval(timer);
+  }, [prefersReducedMotion, isHoverPaused, isUserPaused]);
 
-  const active = TRACK_RECORDS[currentSlide];
+  const activeCase = SAMPLE_CASE_STUDIES[activeIdx] || SAMPLE_CASE_STUDIES[0];
 
   return (
-    <section id="track-record" className="py-16 sm:py-20 bg-slate-50 dark:bg-[#070D18] border-b border-slate-100 dark:border-slate-800 transition-colors duration-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        
-        {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-[#0F3D30] dark:text-emerald-400 text-xs font-semibold uppercase tracking-wider border border-emerald-200 dark:border-emerald-800 mb-2">
-              <Award className="w-3.5 h-3.5" />
-              <span>Proven Track Record</span>
-            </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-              Investigative Milestones & Quantifiable Impact
-            </h2>
-          </div>
-
-          {/* Carousel Arrow Controls */}
-          <div className="flex items-center gap-2">
-            <span className="font-mono text-xs font-bold text-slate-500 mr-2">
-              0{currentSlide + 1} / 0{TRACK_RECORDS.length}
-            </span>
-            <button
-              onClick={prevSlide}
-              className="p-2.5 rounded-md bg-white dark:bg-[#0D1826] border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:text-[#EA580C] hover:border-[#EA580C] shadow-sm transition-colors"
-              aria-label="Previous case milestone"
-            >
-              <ChevronLeft className="w-4 h-4" />
-            </button>
-            <button
-              onClick={nextSlide}
-              className="p-2.5 rounded-md bg-white dark:bg-[#0D1826] border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:text-[#EA580C] hover:border-[#EA580C] shadow-sm transition-colors"
-              aria-label="Next case milestone"
-            >
-              <ChevronRight className="w-4 h-4" />
-            </button>
-          </div>
-        </div>
-
-        {/* Full-Visual Swiping Showcase Card (Clean, No Badges On Top of Image) */}
-        <div 
-          className="relative rounded-2xl overflow-hidden min-h-[440px] sm:min-h-[480px] lg:min-h-[520px] shadow-xl flex items-end select-none group"
-          onMouseEnter={() => setIsPaused(true)}
-          onMouseLeave={() => setIsPaused(false)}
-        >
-          {/* Background Images with Crossfade */}
-          {TRACK_RECORDS.map((item, idx) => (
-            <div
-              key={item.id}
-              className={`absolute inset-0 transition-opacity duration-700 ease-in-out pointer-events-none ${
-                idx === currentSlide ? 'opacity-100 z-0' : 'opacity-0 -z-10'
-              }`}
-              style={{
-                backgroundImage: `url('${item.image}')`,
-                backgroundPosition: 'center 40%',
-                backgroundSize: 'cover',
-                backgroundRepeat: 'no-repeat',
-              }}
+    <section
+      id="track-record"
+      aria-roledescription="carousel"
+      aria-label="Investigative Case Highlights"
+      onMouseEnter={() => setIsHoverPaused(true)}
+      onMouseLeave={() => setIsHoverPaused(false)}
+      className="py-16 md:py-24 xl:py-section bg-surface-subtle dark:bg-surface-subtle-dark border-b border-border-subtle dark:border-border-dark-subtle scroll-mt-36 transition-colors duration-200"
+    >
+      <Container>
+        {/* Governlia highlights-section 7/5 Split */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          {/* Left 7 Cols: SectionHeading + Active Case Breakdown + Thumbnails + Controls */}
+          <div className="lg:col-span-7 space-y-6 text-left">
+            <SectionHeading
+              align="left"
+              watermark="Evidence"
+              eyebrow="Proven Track Record"
+              title="Investigative Milestones & Case Highlights"
             />
-          ))}
 
-          {/* Dark Scrim for High-Contrast Text Legibility */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/55 to-transparent pointer-events-none z-[1]" />
+            {/* Active Case Metadata & Narrative */}
+            <div className="space-y-4 pt-2">
+              <div className="flex flex-wrap items-center gap-3 text-xs font-mono">
+                <span className="px-2.5 py-1 bg-primary text-white font-bold uppercase tracking-wider">
+                  {activeCase.category}
+                </span>
+                <span className="inline-flex items-center gap-1.5 text-ink-muted dark:text-ink-muted-dark font-semibold">
+                  <MapPin className="w-3.5 h-3.5 text-primary" aria-hidden="true" />
+                  <span>{activeCase.district}</span>
+                </span>
+              </div>
 
-          {/* Clean Content Pane (Badges Removed as Requested) */}
-          <div className="relative z-10 p-6 sm:p-12 text-white max-w-3xl space-y-4">
-            
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight text-white leading-tight">
-              {active.title}
-            </h3>
+              <h3 className="text-2xl sm:text-3xl font-bold text-ink dark:text-ink-dark leading-snug">
+                {activeCase.title}
+              </h3>
 
-            <p className="text-xs sm:text-sm md:text-base text-slate-200 font-normal leading-relaxed max-w-2xl">
-              {active.desc}
-            </p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-1">
+                <div className="p-4 bg-surface-card dark:bg-surface-card-dark border border-border dark:border-border-dark">
+                  <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-primary dark:text-primary-on-dark mb-1">
+                    Situation
+                  </div>
+                  <p className="text-xs text-ink-muted dark:text-ink-muted-dark leading-relaxed">
+                    {activeCase.situation}
+                  </p>
+                </div>
 
-            <div className="pt-2 flex items-center gap-3">
-              <button
-                onClick={onOpenTriageModal}
-                className="px-6 py-3 rounded-md bg-[#EA580C] hover:bg-[#D97706] text-white font-semibold text-xs sm:text-sm uppercase tracking-wider transition-all shadow-md flex items-center gap-2"
-              >
-                <span>Request Case Protocol</span>
-                <ArrowRight className="w-4 h-4" />
-              </button>
+                <div className="p-4 bg-surface-card dark:bg-surface-card-dark border border-border dark:border-border-dark">
+                  <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-primary dark:text-primary-on-dark mb-1">
+                    Forensic Findings
+                  </div>
+                  <p className="text-xs text-ink-muted dark:text-ink-muted-dark leading-relaxed">
+                    {activeCase.findings}
+                  </p>
+                </div>
+
+                <div className="p-4 bg-surface-card dark:bg-surface-card-dark border border-border dark:border-border-dark border-l-2 border-l-primary">
+                  <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-primary dark:text-primary-on-dark mb-1 inline-flex items-center gap-1">
+                    <ShieldCheck className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Outcome</span>
+                  </div>
+                  <p className="text-xs font-semibold text-ink dark:text-ink-dark leading-relaxed">
+                    {activeCase.result}
+                  </p>
+                </div>
+              </div>
+
+              <div className="pt-2">
+                <Button
+                  variant="primary"
+                  size="md"
+                  icon={ArrowRight}
+                  showDivider
+                  href="#contact"
+                >
+                  Contact Operations Desk
+                </Button>
+              </div>
             </div>
 
+            {/* 3 Thumbnail Switcher Tiles (Governlia highlights-section thumbs) */}
+            <div className="pt-4 space-y-4">
+              <div
+                className="grid grid-cols-3 gap-3 sm:gap-4"
+                role="tablist"
+                aria-label="Select case highlight"
+              >
+                {SAMPLE_CASE_STUDIES.map((item, idx) => {
+                  const isSelected = idx === activeIdx;
+                  return (
+                    <button
+                      key={item.title}
+                      type="button"
+                      role="tab"
+                      aria-selected={isSelected}
+                      aria-label={`View case ${idx + 1}: ${item.title}`}
+                      onClick={() => setActiveIdx(idx)}
+                      className={`group relative overflow-hidden aspect-[4/3] border-2 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-[0.99] ${
+                        isSelected
+                          ? 'border-primary shadow-governlia-card'
+                          : 'border-transparent opacity-70 hover:opacity-100'
+                      }`}
+                    >
+                      <img
+                        src={item.thumbImage}
+                        alt={item.title}
+                        width={item.thumbWidth}
+                        height={item.thumbHeight}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full h-full object-cover"
+                      />
+                      <span
+                        aria-hidden="true"
+                        className="absolute inset-x-0 bottom-0 px-2 py-1 bg-black/75 text-[10px] font-mono font-bold text-white truncate"
+                      >
+                        0{idx + 1}. {item.category}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Prev / Pause / Next Square Controls */}
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={prevCase}
+                  aria-label="Previous case study"
+                  className="w-11 h-11 inline-flex items-center justify-center rounded-none bg-surface-card dark:bg-surface-card-dark border border-border dark:border-border-dark text-ink dark:text-ink-dark hover:bg-primary hover:text-white hover:border-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-[0.98]"
+                >
+                  <ChevronLeft className="w-4 h-4" aria-hidden="true" />
+                </button>
+
+                <button
+                  type="button"
+                  onClick={nextCase}
+                  aria-label="Next case study"
+                  className="w-11 h-11 inline-flex items-center justify-center rounded-none bg-surface-card dark:bg-surface-card-dark border border-border dark:border-border-dark text-ink dark:text-ink-dark hover:bg-primary hover:text-white hover:border-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-[0.98]"
+                >
+                  <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setIsUserPaused((prev) => !prev)}
+                  aria-pressed={isUserPaused}
+                  aria-label={
+                    isUserPaused
+                      ? 'Resume case highlights auto-advance'
+                      : 'Pause case highlights auto-advance'
+                  }
+                  className="w-11 h-11 inline-flex items-center justify-center rounded-none bg-surface-card dark:bg-surface-card-dark border border-border dark:border-border-dark text-ink dark:text-ink-dark hover:bg-primary hover:text-white hover:border-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-[0.98]"
+                >
+                  {isUserPaused || prefersReducedMotion ? (
+                    <Play className="w-4 h-4" aria-hidden="true" />
+                  ) : (
+                    <Pause className="w-4 h-4" aria-hidden="true" />
+                  )}
+                </button>
+
+                <span className="ml-2 font-mono text-xs font-bold text-ink-muted dark:text-ink-muted-dark tabular-nums">
+                  0{activeIdx + 1} / 0{SAMPLE_CASE_STUDIES.length}
+                </span>
+              </div>
+            </div>
           </div>
 
-          {/* Top-Right Pagination Dots */}
-          <div className="absolute top-6 right-6 z-20 flex items-center gap-1.5">
-            {TRACK_RECORDS.map((_, idx) => (
-              <button
-                key={idx}
-                onClick={() => setCurrentSlide(idx)}
-                className={`transition-all rounded-full ${
-                  idx === currentSlide
-                    ? 'w-6 h-2 bg-[#EA580C]'
-                    : 'w-2 h-2 bg-white/40 hover:bg-white/70'
-                }`}
-                aria-label={`Go to slide ${idx + 1}`}
+          {/* Right 5 Cols: Clean Full-Frame Feature Image */}
+          <div className="lg:col-span-5">
+            <div className="overflow-hidden border border-border dark:border-border-dark bg-surface-card dark:bg-surface-card-dark shadow-governlia-card dark:shadow-governlia-card-dark aspect-[4/3] lg:aspect-[5/6]">
+              <img
+                src={activeCase.featureImage}
+                alt={activeCase.title}
+                width={activeCase.featureWidth}
+                height={activeCase.featureHeight}
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-cover object-center"
               />
-            ))}
+            </div>
           </div>
         </div>
-
-      </div>
+      </Container>
     </section>
   );
 }
