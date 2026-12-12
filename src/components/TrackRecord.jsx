@@ -50,7 +50,7 @@ export default function TrackRecord() {
     <section
       id="track-record"
       aria-roledescription="carousel"
-      aria-label="Investigative Case Highlights"
+      aria-label="Fact Finding Case Highlights"
       onMouseEnter={() => setIsHoverPaused(true)}
       onMouseLeave={() => setIsHoverPaused(false)}
       className="py-16 md:py-24 xl:py-section bg-surface-subtle dark:bg-surface-subtle-dark border-b border-border-subtle dark:border-border-dark-subtle scroll-mt-36 transition-colors duration-200"
@@ -64,7 +64,7 @@ export default function TrackRecord() {
               align="left"
               watermark="Evidence"
               eyebrow="Proven Track Record"
-              title="Investigative Milestones & Case Highlights"
+              title="Fact Finding Milestones & Case Highlights"
             />
 
             {/* Active Case Metadata & Narrative */}
@@ -126,10 +126,10 @@ export default function TrackRecord() {
               </div>
             </div>
 
-            {/* 3 Thumbnail Switcher Tiles (Governlia highlights-section thumbs) */}
+            {/* Thumbnail Switcher Tiles (Governlia highlights-section thumbs) */}
             <div className="pt-4 space-y-4">
               <div
-                className="grid grid-cols-3 gap-3 sm:gap-4"
+                className="grid grid-cols-2 gap-3 sm:gap-4 max-w-md"
                 role="tablist"
                 aria-label="Select case highlight"
               >

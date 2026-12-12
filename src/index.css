@@ -123,3 +123,50 @@ button, a, input, select, textarea {
     animation: none !important;
   }
 }
+
+/* Interactive Geographical Maps */
+:root {
+  --map-hindi-start: #2B7BD6;
+  --map-hindi-end: #1D6EC9;
+  --map-hindi-hover-start: #1D6EC9;
+  --map-hindi-hover-end: #124A8A;
+  --map-up-start: #027368;
+  --map-up-end: #02544D;
+  --map-label-halo: rgba(255, 255, 255, 0.92);
+}
+
+.dark {
+  --map-hindi-start: #3B8AE3;
+  --map-hindi-end: #1D6EC9;
+  --map-hindi-hover-start: #5AA3F8;
+  --map-hindi-hover-end: #2B7BD6;
+  --map-up-start: #038578;
+  --map-up-end: #026058;
+  --map-label-halo: rgba(17, 17, 17, 0.9);
+}
+
+.map-region-path {
+  transition: fill 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    stroke 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    stroke-width 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+.map-region-path:focus-visible {
+  outline: none;
+  filter: brightness(1.08);
+}
+
+.map-district-label {
+  paint-order: stroke fill;
+  stroke: var(--map-label-halo);
+  stroke-width: 2.6px;
+  stroke-linejoin: round;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-region-path {
+    transition: none !important;
+  }
+}

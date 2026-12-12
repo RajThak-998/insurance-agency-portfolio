@@ -50,7 +50,7 @@ export default function Footer() {
                 Central Claims &amp; Risk Intelligence Desk
               </div>
               <div className="text-xs text-white/60">
-                Incorporated {COMPANY_INFO.incorporationDate} • 75 Districts of Uttar Pradesh
+                Incorporated {COMPANY_INFO.incorporationDate} • Operations Across India
               </div>
             </div>
           </div>
@@ -83,7 +83,7 @@ export default function Footer() {
             </div>
 
             <p className="text-sm text-white/65 leading-relaxed max-w-sm">
-              {COMPANY_INFO.name} ({COMPANY_INFO.brandAcronym}) delivers court-defensible claims investigation, verification, and anti-fraud intelligence across Uttar Pradesh.
+              {COMPANY_INFO.name} ({COMPANY_INFO.brandAcronym}) delivers court-defensible claims Fact Finding, verification, and anti-fraud intelligence across India.
             </p>
 
             <div className="flex flex-wrap gap-2 pt-1 text-[11px] font-mono text-white/80">
@@ -238,8 +238,6 @@ export default function Footer() {
             <span className="font-mono text-[11px] text-white/75">
               CIN: {COMPANY_INFO.cin}
             </span>
-            <span className="text-white/25" aria-hidden="true">•</span>
-            <span className="font-mono text-[11px] text-white/75">{COMPANY_INFO.roc}</span>
             <span className="text-white/25" aria-hidden="true">•</span>
             <span className="font-mono text-[11px] text-white/75">
               Indian Evidence Act Adherence

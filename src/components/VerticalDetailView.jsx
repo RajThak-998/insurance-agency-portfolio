@@ -64,7 +64,7 @@ export default function VerticalDetailView({ slug }) {
           <aside className="lg:col-span-4 space-y-6">
             <div className="bg-surface-card dark:bg-surface-card-dark border border-border dark:border-border-dark p-6">
               <h2 className="text-lg font-bold text-ink dark:text-ink-dark pb-4 border-b border-border dark:border-border-dark">
-                All Investigation Verticals
+                All Fact Finding Verticals
               </h2>
               <ul className="divide-y divide-border-subtle dark:divide-border-dark-subtle mt-2">
                 {SERVICES.map((item) => {

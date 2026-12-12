@@ -11,7 +11,7 @@ import {
   ShieldAlert,
   ShieldCheck,
 } from 'lucide-react';
-import { INVESTIGATION_PROCESS, SERVICES } from '../data/companyData';
+import { FACT_FINDING_PROCESS, SERVICES } from '../data/companyData';
 import { Container, SectionHeading } from './ui';
 
 const VERTICAL_ICONS = {
@@ -30,8 +30,8 @@ const PROCESS_ICON_MAP = {
 };
 
 export default function Services() {
-  const primaryStages = INVESTIGATION_PROCESS.slice(0, 3);
-  const finalStages = INVESTIGATION_PROCESS.slice(3);
+  const primaryStages = FACT_FINDING_PROCESS.slice(0, 3);
+  const finalStages = FACT_FINDING_PROCESS.slice(3);
 
   return (
     <section
@@ -43,7 +43,7 @@ export default function Services() {
         <Container>
           <SectionHeading
             watermark="Protocol"
-            eyebrow="Claims Investigation Lifecycle"
+            eyebrow="Claims Fact Finding Lifecycle"
             title="Five-Stage Field Verification Methodology"
             lead="Structured chain-of-custody workflow from initial mandate triage to court-defensible evidentiary dossier delivery."
           />
@@ -131,10 +131,10 @@ export default function Services() {
             watermark="Verticals"
             eyebrow="Specialized Practice Verticals"
             title="Claims Verification & Anti-Fraud Services"
-            lead="Domain-specific field scrutiny across motor, theft, commercial property, health, and statewide vendor coordination."
+            lead="Domain-specific field scrutiny across motor, commercial property, health, and nationwide vendor coordination."
           />
 
-          <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-7">
             {SERVICES.map((service) => {
               const IconComp = VERTICAL_ICONS[service.iconName] || ShieldCheck;
               return (

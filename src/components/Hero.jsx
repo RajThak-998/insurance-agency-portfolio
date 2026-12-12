@@ -7,7 +7,6 @@ import {
   Pause,
   Play,
   ShieldCheck,
-  TrendingUp,
   Users,
 } from 'lucide-react';
 import {
@@ -21,7 +20,6 @@ import { Button, Container } from './ui';
 const METRIC_ICONS = {
   Users,
   Clock,
-  TrendingUp,
   ShieldCheck,
 };
 
@@ -73,7 +71,7 @@ export default function Hero() {
 
   // Complementary statutory metrics from KEY_METRICS (excluding duplicates of HERO_METRICS)
   const trustHighlights = KEY_METRICS.filter((m) =>
-    ['7+', '75', '100%'].includes(m.value)
+    ['7+', '100%'].includes(m.value)
   );
 
   return (
@@ -85,7 +83,7 @@ export default function Hero() {
       <div
         role="region"
         aria-roledescription="carousel"
-        aria-label="Claims Investigation Highlights"
+        aria-label="Claims Fact Finding Highlights"
         className="relative w-full min-h-[540px] sm:min-h-[600px] lg:min-h-[660px] flex flex-col justify-between overflow-hidden bg-surface-topbar select-none"
         onMouseEnter={() => setIsHoverPaused(true)}
         onMouseLeave={() => setIsHoverPaused(false)}
@@ -260,8 +258,8 @@ export default function Hero() {
         />
 
         <Container className="relative z-10 py-12 sm:py-16">
-          {/* Primary 4 Hero Metrics (circular icon ring + dash + label + bold tabular stat) */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6">
+          {/* Primary 3 Hero Metrics (circular icon ring + dash + label + bold tabular stat) */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
             {HERO_METRICS.map((metric) => {
               const IconComp = METRIC_ICONS[metric.iconName] || ShieldCheck;
               return (
@@ -302,7 +300,7 @@ export default function Hero() {
             </div>
 
             <div className="font-mono text-[11px] text-white/65">
-              {COMPANY_INFO.name} • {COMPANY_INFO.roc}
+              {COMPANY_INFO.name}
             </div>
           </div>
         </Container>

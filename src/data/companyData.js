@@ -5,18 +5,14 @@ export const COMPANY_INFO = {
   shortName: "Autocratic Management Services",
   brandAcronym: "AMSPL",
   cin: "U74999UP2018PTC110338",
-  roc: "ROC Kanpur",
   incorporationDate: "November 15, 2018",
   yearsInOperation: "7+",
   groupExperienceYears: "15+",
   sisterConcern: "ERE Management Services Private Limited (Est. 2010)",
-  authorizedCapital: "₹10,00,000",
-  paidUpCapital: "₹1,00,000",
-  annualRevenueScale: "₹93.4 Lakh (FY 2024-25)",
-  tagline: "Trusted Insurance Investigation, Claims Verification & Risk Management Across Uttar Pradesh",
-  
+  tagline: "Trusted Insurance Fact Finding, Claims Verification & Risk Management Across India",
+
   contact: {
-    officialEmail: "radheyrspandey9@rediffmail.com",
+    officialEmail: "autocratic.mspl@gmail.com",
     // TODO(client): confirm custom corporate domain email before rendering
     corporateEmail: "contact@autocraticmanagement.com",
     // TODO(client): replace placeholder helplinePhone with real number before rendering
@@ -25,7 +21,7 @@ export const COMPANY_INFO = {
     deskPhone: "+91 522 XXXXXXX",
     workingHours: "Monday – Saturday: 9:30 AM – 7:00 PM (IST)",
     sundayStatus: "Emergency Response & Catastrophe Team On-Call",
-    
+
     operationalOffice: {
       title: "Operational Corporate Office",
       addressLine1: "3rd Floor, B, 1/60, Sector-P, Sector K",
@@ -39,28 +35,11 @@ export const COMPANY_INFO = {
       addressLine2: "Aliganj, Lucknow, Uttar Pradesh",
       pincode: "226021"
     }
-  },
-
-  directors: [
-    {
-      name: "Radhey Shyam Pandey",
-      role: "Managing Director & Co-Founder",
-      din: "Director Identification Verified",
-      experience: "15+ Years Industry Experience",
-      bio: "Veteran risk strategist and field investigation leader with over 15 years in general insurance claims verification. Spearheaded extensive investigative networks across northern India, co-founding ERE Management Services Pvt Ltd in 2010 and establishing Autocratic Management Services in 2018 to deliver institutional-grade forensic investigation across Uttar Pradesh."
-    },
-    {
-      name: "Shubhani Pandey",
-      role: "Director & Co-Founder",
-      din: "Director Identification Verified",
-      experience: "Corporate Governance & Field Administration",
-      bio: "Key executive driving operational governance, quality assurance, compliance auditing, and investigator liaison across 75 districts. Ensures rigorous evidence chain-of-custody and adherence to statutory insurance investigation protocols."
-    }
-  ]
+  }
 };
 
 export const INSTITUTIONAL_PILLARS = [
-  '100% Pan-UP Field Operations across all 75 districts',
+  'Operations across India',
   '15+ years group heritage via ERE Management Services (Est. 2010)',
   'Vetted internal field investigators with zero sub-contracting',
   'Court-defensible dossiers aligned with Indian Evidence Act protocols',
@@ -68,29 +47,32 @@ export const INSTITUTIONAL_PILLARS = [
 
 export const ABOUT_GALLERY = [
   {
-    src: '/images/ams-about-consultation.webp',
-    width: 1376,
-    height: 768,
-    alt: 'Senior claims analysts reviewing insurer investigation dossiers',
-  },
-  {
-    src: '/images/ams-corporate-trust.webp',
-    width: 1376,
-    height: 768,
-    alt: 'Institutional claims governance and verification review',
-  },
-  {
-    src: '/images/ams-stage-dossier.webp',
+    src: '/images/ams-about-india-command.jpg',
     width: 1200,
-    height: 800,
-    alt: 'Court-defensible evidentiary chain-of-custody documentation',
+    height: 896,
+    label: 'National Command Desk',
+    alt: 'Indian corporate claims analysts reviewing insurance dossiers in an executive glass boardroom',
+  },
+  {
+    src: '/images/ams-about-field-precision.jpg',
+    width: 1200,
+    height: 896,
+    label: 'On-Ground Verification',
+    alt: 'Indian field surveyor inspecting commercial logistics inventory with digital tablet and camera',
+  },
+  {
+    src: '/images/ams-about-legal-archive.jpg',
+    width: 896,
+    height: 1200,
+    label: 'Evidentiary Precision',
+    alt: 'Brushed bronze scales of justice and bound statutory legal volumes in a sunlit marble atrium',
   },
 ];
 
 export const SERVICES = [
   {
     id: "motor-claims",
-    title: "Motor Claims Investigation",
+    title: "Motor Claims Fact Finding",
     tagline: "Own Damage (OD), Third Party (TP) & MACT Verification",
     iconName: "Car",
     image: "/images/ams-clean-motor.webp",
@@ -105,24 +87,6 @@ export const SERVICES = [
       "Driver license & commercial permit verification with RTO records"
     ],
     highlight: "Average Turnaround: 24 - 48 Hours"
-  },
-  {
-    id: "theft-fraud",
-    title: "Theft & Anti-Fraud Control",
-    tagline: "Staged Theft, Key Forensics & FIR Scrutiny",
-    iconName: "ShieldAlert",
-    image: "/images/ams-clean-fraud.webp",
-    width: 1200,
-    height: 1200,
-    description: "Multi-layered anti-fraud intelligence combining physical detective field work, digital footprint tracking, and official law enforcement liaison.",
-    deliverables: [
-      "Vehicle & commercial asset theft claim genuineness check",
-      "Key forensic analysis, duplicate key verification & lock examination",
-      "Police station FIR, NCR, and final untraced report (FR) physical verification",
-      "CCTV footage retrieval, neighbour inquiries & witness credibility checks",
-      "Detection of organized theft rackets and pre-planned abandonment"
-    ],
-    highlight: "Over ₹4.2+ Cr Fraud Prevented (Est.)"
   },
   {
     id: "non-motor",
@@ -163,20 +127,20 @@ export const SERVICES = [
   {
     id: "field-coordination",
     title: "Vendor & Field Team Coordination",
-    tagline: "Pan-UP Command Center & Chain-of-Custody Dossiers",
+    tagline: "National Command Center & Chain-of-Custody Dossiers",
     iconName: "Network",
     image: "/images/ams-slide-command.webp",
     width: 1376,
     height: 768,
-    description: "Statewide field orchestration connecting centralized operational management in Lucknow with grassroots investigators in all 75 UP districts.",
+    description: "Coordinated field orchestration connecting centralized operational management in Lucknow with grassroots field teams across India.",
     deliverables: [
       "Centralized triage desk in Aliganj, Lucknow with dedicated claim coordinators",
-      "Network of 120+ vetted field investigators covering rural & urban UP",
+      "Network of 120+ vetted field investigators covering rural & urban India",
       "Geo-tagged, time-stamped digital photographic & video evidence collection",
       "Strict compliance with Insurer Standard Operating Procedures (SOPs)",
-      "Standardized court-admissible investigation dossiers ready for underwriting"
+      "Standardized court-admissible Fact Finding dossiers ready for underwriting"
     ],
-    highlight: "100% Pan-UP Geographic Reach"
+    highlight: "Operations Across India"
   }
 ];
 
@@ -184,9 +148,6 @@ export const UP_REGIONS = [
   {
     name: "Central UP (HQ Hub)",
     hub: "Lucknow & Kanpur",
-    image: "/images/ams-service-motor-v2.webp",
-    width: 1376,
-    height: 768,
     districts: ["Lucknow", "Kanpur Nagar", "Kanpur Dehat", "Sitapur", "Unnao", "Raebareli", "Hardoi", "Lakhimpur Kheri", "Barabanki"],
     tat: "12 - 24 Hours",
     officers: "30+ Field Executives"
@@ -194,9 +155,6 @@ export const UP_REGIONS = [
   {
     name: "Western UP",
     hub: "Noida, Meerut & Agra",
-    image: "/images/ams-service-hospital-v2.webp",
-    width: 1376,
-    height: 768,
     districts: ["Meerut", "Agra", "Gautam Buddha Nagar (Noida)", "Ghaziabad", "Aligarh", "Mathura", "Bareilly", "Moradabad", "Saharanpur", "Muzaffarnagar", "Bulandshahr"],
     tat: "24 - 36 Hours",
     officers: "28+ Field Executives"
@@ -204,9 +162,6 @@ export const UP_REGIONS = [
   {
     name: "Eastern UP",
     hub: "Varanasi & Gorakhpur",
-    image: "/images/ams-service-commercial-v2.webp",
-    width: 1376,
-    height: 768,
     districts: ["Varanasi", "Gorakhpur", "Prayagraj", "Ayodhya", "Basti", "Mirzapur", "Azamgarh", "Jaunpur", "Ghazipur", "Deoria", "Ballia"],
     tat: "24 - 48 Hours",
     officers: "26+ Field Executives"
@@ -214,16 +169,115 @@ export const UP_REGIONS = [
   {
     name: "Bundelkhand & Southern UP",
     hub: "Jhansi & Banda",
-    image: "/images/ams-service-fraud-v2.webp",
-    width: 1376,
-    height: 768,
     districts: ["Jhansi", "Lalitpur", "Jalaun", "Hamirpur", "Banda", "Mahoba", "Chitrakoot"],
     tat: "24 - 48 Hours",
     officers: "16+ Field Executives"
   }
 ];
 
-export const ALL_75_DISTRICTS = [
+const GEO_NAME_ALIASES = {
+  "rae bareli": "raebareli",
+  "shrawasti": "shravasti",
+};
+
+export function normalizeGeoName(name = "") {
+  const cleaned = String(name)
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, "")
+    .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  return GEO_NAME_ALIASES[cleaned] || cleaned;
+}
+
+const DISTRICT_HUB_LOOKUP = (() => {
+  const map = new Map();
+  UP_REGIONS.forEach((region) => {
+    region.districts.forEach((rawDistrict) => {
+      map.set(normalizeGeoName(rawDistrict), region);
+    });
+  });
+  return map;
+})();
+
+export function getDistrictCoverageDetails(districtName) {
+  const key = normalizeGeoName(districtName);
+  const region = DISTRICT_HUB_LOOKUP.get(key);
+  const isHeadquarters = key === "lucknow";
+
+  if (region) {
+    return {
+      district: districtName,
+      isConfirmedOperational: true,
+      isHeadquarters,
+      statusLabel: isHeadquarters ? "Operational Headquarters & Hub" : "Confirmed Regional Hub Coverage",
+      regionName: region.name,
+      hub: region.hub,
+      tat: region.tat,
+      officers: region.officers,
+      note: isHeadquarters
+        ? `Central command coordinated from ${COMPANY_INFO.contact.operationalOffice.addressLine2} (${COMPANY_INFO.contact.operationalOffice.pincode}).`
+        : `Dispatched and monitored through the ${region.name} hub (${region.hub}).`,
+    };
+  }
+
+  return {
+    district: districtName,
+    isConfirmedOperational: false,
+    isHeadquarters: false,
+    statusLabel: "Coverage Confirmation on Request",
+    regionName: null,
+    hub: null,
+    tat: null,
+    officers: null,
+    note: "Verified regional hub assignment is not pre-listed for this district. Coordinate directly with our Lucknow desk to confirm mandate availability and deployment timelines.",
+  };
+}
+
+export function getStateCoverageDetails(stateName, isHindiRegion) {
+  const key = normalizeGeoName(stateName);
+  if (key === "uttar pradesh") {
+    return {
+      state: stateName,
+      isOperationalConfirmed: true,
+      isHindiRegion: true,
+      classification: "Operational Headquarters & Regional Hub Network",
+      statusLabel: "Confirmed Operational Presence",
+      headquarters: `${COMPANY_INFO.contact.operationalOffice.addressLine2} (${COMPANY_INFO.contact.operationalOffice.pincode})`,
+      hubsCount: UP_REGIONS.length,
+      summary: "Primary operational command center in Aliganj, Lucknow coordinating four regional verification hubs across Central, Western, Eastern, and Bundelkhand divisions.",
+      note: "Explore the dedicated Uttar Pradesh district map below to inspect district-level regional hubs and turnaround times.",
+    };
+  }
+
+  if (isHindiRegion) {
+    return {
+      state: stateName,
+      isOperationalConfirmed: false,
+      isHindiRegion: true,
+      classification: "Hindi-Speaking Linguistic Region",
+      statusLabel: "Regional Coordination Available on Inquiry",
+      headquarters: null,
+      hubsCount: null,
+      summary: "Major Hindi-speaking state or union territory aligned with our core documentation and field communication capabilities.",
+      note: "Highlighting reflects major Hindi usage across India and does not imply an autonomous local branch office. Inter-state mandates are reviewed directly via our central desk.",
+    };
+  }
+
+  return {
+    state: stateName,
+    isOperationalConfirmed: false,
+    isHindiRegion: false,
+    classification: "Indian State / Union Territory",
+    statusLabel: "Central Desk Inquiry",
+    headquarters: null,
+    hubsCount: null,
+    summary: "State or union territory outside the core Hindi linguistic belt.",
+    note: "Please reach out to our Lucknow corporate operations desk to confirm case feasibility and regional coordination.",
+  };
+}
+
+export const UP_DISTRICTS = [
   "Agra", "Aligarh", "Ambedkar Nagar", "Amethi", "Amroha", "Auraiya", "Ayodhya", "Azamgarh", "Baghpat", "Bahraich",
   "Ballia", "Balrampur", "Banda", "Barabanki", "Bareilly", "Basti", "Bhadohi", "Bijnor", "Budaun", "Bulandshahr",
   "Chandauli", "Chitrakoot", "Deoria", "Etah", "Etawah", "Farrukhabad", "Fatehpur", "Firozabad", "Gautam Buddha Nagar",
@@ -237,18 +291,16 @@ export const ALL_75_DISTRICTS = [
 export const KEY_METRICS = [
   { value: "7+", label: "Years of Incorporation", sub: "Since November 2018" },
   { value: "15+", label: "Years Group Heritage", sub: "ERE Group Roots (2010)" },
-  { value: "75", label: "UP Districts Covered", sub: "100% Statewide Network" },
-  { value: "₹93.4L", label: "FY25 Annual Scale", sub: "Consistent YoY Growth" },
   { value: "24-48h", label: "Rapid Field Response", sub: "Fastest Ground TAT" },
   { value: "100%", label: "Court Defensible", sub: "Strict Chain-of-Custody" }
 ];
 
-export const INVESTIGATION_PROCESS = [
+export const FACT_FINDING_PROCESS = [
   {
     step: "01",
     iconName: "Clock",
     title: "Case Intake & Priority Triage",
-    desc: "Receipt of investigation mandate from insurer portal or email. Immediate automated cross-check against historical fraud databases and local district assignment within 2-4 hours.",
+    desc: "Receipt of Fact Finding mandate from insurer portal or email. Immediate cross-check against historical fraud databases and local district assignment within 2-4 hours.",
     time: "0 - 4 Hours"
   },
   {
@@ -276,7 +328,7 @@ export const INVESTIGATION_PROCESS = [
     step: "05",
     iconName: "FileCheck2",
     title: "Defensible Dossier Submission",
-    desc: "Delivery of standardized, audit-ready investigation dossier formatted strictly according to corporate insurer guidelines, directly uploaded to client portal or emailed securely.",
+    desc: "Delivery of standardized, audit-ready Fact Finding dossier formatted strictly according to corporate insurer guidelines, directly uploaded to client portal or emailed securely.",
     time: "Final Deliverable"
   }
 ];
@@ -295,20 +347,6 @@ export const SAMPLE_CASE_STUDIES = [
     situation: "High-value luxury SUV reported sudden rollover after stray cattle encounter, claiming ₹14.8 Lakh total loss.",
     findings: "Physical road scrutiny showed no skid marks; roadside shop CCTV revealed previous tow-truck unloading. Duplicate key forensic audit indicated engine shut down miles away.",
     result: "Repudiation supported with full video evidence; 100% claim liability saved for insurer."
-  },
-  {
-    category: "Theft Verification",
-    title: "Commercial Truck Stolen with Single Key",
-    district: "Kanpur Dehat",
-    thumbImage: "/images/ams-service-fraud.webp",
-    thumbWidth: 1376,
-    thumbHeight: 768,
-    featureImage: "/images/ams-service-fraud.webp",
-    featureWidth: 1376,
-    featureHeight: 768,
-    situation: "Commercial transport vehicle claimed stolen from parking bay overnight within 48 hours of policy renewal.",
-    findings: "Investigator liaison with toll plaza FASTag logs proved vehicle passed tolls 3 days after claimed theft date with original owner's mobile active in tandem.",
-    result: "Fraud syndicate busted; FIR revised and formal insurer claim closure without payout."
   },
   {
     category: "Health & Hospital Audit",
@@ -334,8 +372,7 @@ export const NAV_LINKS = [
     label: "Services",
     href: "#services",
     children: [
-      { id: "motor-claims", label: "Motor Claims Investigation", href: "#/vertical/motor-claims" },
-      { id: "theft-fraud", label: "Theft & Anti-Fraud Control", href: "#/vertical/theft-fraud" },
+      { id: "motor-claims", label: "Motor Claims Fact Finding", href: "#/vertical/motor-claims" },
       { id: "non-motor", label: "Non-Motor & Commercial Surveys", href: "#/vertical/non-motor" },
       { id: "health-livestock", label: "Health & Livestock Verification", href: "#/vertical/health-livestock" },
       { id: "field-coordination", label: "Vendor & Field Team Coordination", href: "#/vertical/field-coordination" },
@@ -347,8 +384,7 @@ export const NAV_LINKS = [
 ];
 
 export const FOOTER_SERVICES = [
-  { label: "Motor Claims Investigation", href: "#services" },
-  { label: "Theft & Anti-Fraud Control", href: "#services" },
+  { label: "Motor Claims Fact Finding", href: "#services" },
   { label: "Non-Motor & Commercial Surveys", href: "#services" },
   { label: "Health & Livestock Verification", href: "#services" },
   { label: "Vendor & Field Coordination", href: "#services" },
@@ -356,7 +392,7 @@ export const FOOTER_SERVICES = [
 
 export const FOOTER_LINKS = [
   { label: "Home", href: "#" },
-  { label: "Investigation Verticals", href: "#services" },
+  { label: "Fact Finding Verticals", href: "#services" },
   { label: "Coverage & Districts", href: "#coverage" },
   { label: "Proven Track Record", href: "#track-record" },
   { label: "Operations Desk", href: "#contact" },
@@ -368,7 +404,7 @@ export const HERO_SLIDES = [
     image: "/images/ams-slide-motor.webp",
     width: 1376,
     height: 768,
-    kicker: "Insurance Investigation & Forensic Reconstruction",
+    kicker: "Insurance Fact Finding & Forensic Reconstruction",
     title: "Comprehensive Claims Forensics & Risk Mitigation",
     subtitle:
       "Protecting insurer loss ratios with dedicated on-ground field verification and evidentiary reconstruction.",
@@ -388,7 +424,7 @@ export const HERO_SLIDES = [
     image: "/images/ams-slide-commercial.webp",
     width: 1376,
     height: 768,
-    kicker: "Commercial Property & Arson Investigation",
+    kicker: "Commercial Property & Arson Fact Finding",
     title: "Commercial Asset, Fire & Stock Loss Surveys",
     subtitle:
       "High-quantum warehouse stock reconciliation, industrial loss analysis, and physical inventory audits.",
@@ -419,13 +455,6 @@ export const HERO_METRICS = [
     number: "24–48h",
     label: "Rapid Turnaround",
     sub: "Sub-24h Priority Scene Response",
-  },
-  {
-    id: "scale",
-    iconName: "TrendingUp",
-    number: "₹93.4L",
-    label: "Annual Scale",
-    sub: "FY25 Casework Volume & Run-Rate",
   },
   {
     id: "heritage",

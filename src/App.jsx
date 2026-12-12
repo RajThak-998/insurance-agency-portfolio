@@ -5,7 +5,6 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import AboutSection from './components/AboutSection';
 import Services from './components/Services';
-import LeadershipSection from './components/LeadershipSection';
 import CoverageSection from './components/CoverageSection';
 import TrackRecord from './components/TrackRecord';
 import Contact from './components/Contact';
@@ -36,7 +35,6 @@ export default function App() {
               <Hero />
               <AboutSection />
               <Services />
-              <LeadershipSection />
               <CoverageSection />
               <TrackRecord />
               <Contact />

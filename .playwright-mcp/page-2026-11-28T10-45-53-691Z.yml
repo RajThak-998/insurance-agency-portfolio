@@ -1,0 +1,892 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]: Preloader Close
+    - banner [ref=e12]:
+      - generic [ref=e15]:
+        - generic [ref=e17]:
+          - generic [ref=e18]: 
+          - link "Latest City News" [ref=e19] [cursor=pointer]:
+            - /url: "#"
+          - text: "Coronavirus: Restrictions eased in parts of some islands"
+        - text:     
+      - generic [ref=e22]:
+        - link [ref=e25] [cursor=pointer]:
+          - /url: index.html
+        - generic [ref=e26]:
+          - generic [ref=e27] [cursor=pointer]
+          - text:   
+        - text: 
+    - generic [ref=e28]:
+      - generic [ref=e30]:
+        - generic [ref=e34]:
+          - generic:
+            - link "Read More ":
+              - /url: "#"
+            - link "Virtual Tour ":
+              - /url: "#"
+        - generic [ref=e38]:
+          - generic:
+            - link "Read More ":
+              - /url: "#"
+            - link "Virtual tour ":
+              - /url: "#"
+        - generic [ref=e42]:
+          - generic:
+            - link "Read More ":
+              - /url: "#"
+            - link "Virtual Tour ":
+              - /url: "#"
+        - generic [ref=e46]:
+          - generic:
+            - link "Read More ":
+              - /url: "#"
+            - link "Virtual Tour ":
+              - /url: "#"
+        - generic [ref=e50]:
+          - generic:
+            - link "Read More ":
+              - /url: "#"
+            - link "Virtual tour ":
+              - /url: "#"
+      - text:  
+    - generic [ref=e53]:
+      - generic [ref=e54]: Governlia
+      - generic [ref=e55]: City With Equity - Efficiency - Opportunity
+      - heading "Infrastructures, Wide Spaces & Flawless Attractions" [level=2] [ref=e56]
+    - generic [ref=e68]:
+      - generic [ref=e69]: Governlia
+      - generic [ref=e70]: City With Equity - Efficiency - Opportunity
+      - heading "City Programs & Initiatives" [level=2] [ref=e71]
+    - generic [ref=e82]:
+      - generic [ref=e83]:
+        - generic [ref=e84]: Governlia
+        - generic [ref=e85]: City With Equity - Efficiency - Opportunity
+        - heading "Message From City Mayor" [level=2] [ref=e86]
+      - generic [ref=e88]:
+        - heading "Meet Tim Brexton" [level=3] [ref=e89]
+        - heading "Elected since August 25, 2017" [level=4] [ref=e90]
+        - generic [ref=e91]:
+          - paragraph [ref=e92]: Hiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+          - paragraph [ref=e93]: Excepteur sint occaecat cupidatat non proident suntin culpa qui officia deserunt mollit anim idm est laborum. Sed perspiciatis und omnis iste natus error sit voluptatem accusantium.
+        - generic [ref=e95]: The City Mayor
+    - generic [ref=e103]:
+      - generic [ref=e105]:
+        - generic [ref=e107]:
+          - heading "Explore Governlia" [level=4] [ref=e108]
+          - heading "Our City Guides" [level=3] [ref=e109]
+          - link "" [ref=e111] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e114]:
+          - heading "Explore Governlia" [level=4] [ref=e115]
+          - heading "Our City Guides" [level=3] [ref=e116]
+          - generic [ref=e117]: Veniam quis nostrud exercitation sed llamco conseqa rure dolorn repreh derit ...
+          - link "" [ref=e119] [cursor=pointer]:
+            - /url: "#"
+      - generic [ref=e122]:
+        - generic [ref=e124]:
+          - heading "Explore Governlia" [level=4] [ref=e125]
+          - heading "Main Tourist Spots" [level=3] [ref=e126]
+          - link "" [ref=e128] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e131]:
+          - heading "Explore Governlia" [level=4] [ref=e132]
+          - heading "Main Tourist Spots" [level=3] [ref=e133]
+          - generic [ref=e134]: Veniam quis nostrud exercitation sed llamco conseqa rure dolorn repreh derit ...
+          - link "" [ref=e136] [cursor=pointer]:
+            - /url: "#"
+      - generic [ref=e139]:
+        - generic [ref=e141]:
+          - heading "Explore Governlia" [level=4] [ref=e142]
+          - heading "Experience Now" [level=3] [ref=e143]
+          - link "" [ref=e145] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e148]:
+          - heading "Explore Governlia" [level=4] [ref=e149]
+          - heading "Experience Now" [level=3] [ref=e150]
+          - generic [ref=e151]: Veniam quis nostrud exercitation sed llamco conseqa rure dolorn repreh derit ...
+          - link "" [ref=e153] [cursor=pointer]:
+            - /url: "#"
+      - generic [ref=e156]:
+        - generic [ref=e158]:
+          - heading "Explore Governlia" [level=4] [ref=e159]
+          - heading "Culture & History" [level=3] [ref=e160]
+          - link "" [ref=e162] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e165]:
+          - heading "Explore Governlia" [level=4] [ref=e166]
+          - heading "Culture & History" [level=3] [ref=e167]
+          - generic [ref=e168]: Veniam quis nostrud exercitation sed llamco conseqa rure dolorn repreh derit ...
+          - link "" [ref=e170] [cursor=pointer]:
+            - /url: "#"
+    - generic [ref=e174]:
+      - generic [ref=e175]: Governlia
+      - generic [ref=e176]: City With Equity - Efficiency - Opportunity
+      - heading "City Municipality Services And Departments" [level=2] [ref=e177]
+    - generic [ref=e189]:
+      - generic [ref=e190]:
+        - generic [ref=e191]: Governlia
+        - generic [ref=e192]: City With Equity - Efficiency - Opportunity
+        - heading "City Municipality Services And Departments" [level=2] [ref=e193]
+      - generic [ref=e196]:
+        - generic [ref=e197]:
+          - heading "Luxe Street With Buildings" [level=4] [ref=e198]
+          - generic [ref=e199]: Hiusmod tempor incididunt ut labore et dolore magna aliqua. Ut minim veniay quis nostrud exercitation ullamco laboris nisi ut aliquip ex ela reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+          - link "View Details " [ref=e201] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e203]:
+          - generic [ref=e205] [cursor=pointer]
+          - generic [ref=e207] [cursor=pointer]
+          - generic [ref=e209] [cursor=pointer]
+          - generic [ref=e211] [cursor=pointer]
+          - generic [ref=e213] [cursor=pointer]
+          - generic [ref=e215] [cursor=pointer]
+        - generic [ref=e216]:
+          - button "Previous slide" [disabled] [ref=e217] [cursor=pointer]:
+            - generic [ref=e218]: 
+          - button "Next slide" [ref=e220] [cursor=pointer]:
+            - generic [ref=e221]: 
+    - generic [ref=e240]:
+      - generic [ref=e241]: Governlia
+      - generic [ref=e242]: City With Equity - Efficiency - Opportunity
+      - heading "Upcoming City Events" [level=2] [ref=e243]
+    - generic [ref=e249]:
+      - heading [level=2] [ref=e250]:
+        - strong [ref=e251]: Experience The Great
+        - text: Countryside And Enjoy Hiking
+      - generic [ref=e252]: Eabore ipsum dolor sit amet consectetur adipisicing tempor
+      - link "" [ref=e254] [cursor=pointer]:
+        - /url: https://www.youtube.com/watch?v=nfP5N9Yc72A&t=28s
+    - generic [ref=e256]:
+      - generic [ref=e257]: The Reviews
+      - generic [ref=e262]:
+        - generic [ref=e265]:
+          - generic [ref=e266]:
+            - generic [ref=e267]: Veniam quis nostrud exercitation laboris nis aliquip sed conseq dolor repreh der luptate velit excepteur voluptate vlitey cillum dole.
+            - generic [ref=e268]:
+              - generic [ref=e269]: 
+              - generic [ref=e270]: 
+              - generic [ref=e271]: 
+              - generic [ref=e272]: 
+              - generic [ref=e273]: 
+            - generic [ref=e274]: 
+          - generic [ref=e279]:
+            - heading "Robert John" [level=4] [ref=e281]
+            - generic [ref=e282]: Tourist Visitor
+        - generic [ref=e285]:
+          - generic [ref=e286]:
+            - generic [ref=e287]: Veniam quis nostrud exercitation laboris nis aliquip sed conseq dolor repreh der luptate velit excepteur voluptate vlitey cillum dole.
+            - generic [ref=e288]:
+              - generic [ref=e289]: 
+              - generic [ref=e290]: 
+              - generic [ref=e291]: 
+              - generic [ref=e292]: 
+              - generic [ref=e293]: 
+            - generic [ref=e294]: 
+          - generic [ref=e299]:
+            - heading "Amanda Linsy" [level=4] [ref=e301]
+            - generic [ref=e302]: Tourist Visitor
+        - generic [ref=e305]:
+          - generic [ref=e306]:
+            - generic [ref=e307]: Veniam quis nostrud exercitation laboris nis aliquip sed conseq dolor repreh der luptate velit excepteur voluptate vlitey cillum dole.
+            - generic [ref=e308]:
+              - generic [ref=e309]: 
+              - generic [ref=e310]: 
+              - generic [ref=e311]: 
+              - generic [ref=e312]: 
+              - generic [ref=e313]: 
+            - generic [ref=e314]: 
+          - generic [ref=e319]:
+            - heading "William Everton" [level=4] [ref=e321]
+            - generic [ref=e322]: Tourist Visitor
+        - generic [ref=e325]:
+          - generic [ref=e326]:
+            - generic [ref=e327]: Veniam quis nostrud exercitation laboris nis aliquip sed conseq dolor repreh der luptate velit excepteur voluptate vlitey cillum dole.
+            - generic [ref=e328]:
+              - generic [ref=e329]: 
+              - generic [ref=e330]: 
+              - generic [ref=e331]: 
+              - generic [ref=e332]: 
+              - generic [ref=e333]: 
+            - generic [ref=e334]: 
+          - generic [ref=e339]:
+            - heading "Robert John" [level=4] [ref=e341]
+            - generic [ref=e342]: Tourist Visitor
+        - generic [ref=e345]:
+          - generic [ref=e346]:
+            - generic [ref=e347]: Veniam quis nostrud exercitation laboris nis aliquip sed conseq dolor repreh der luptate velit excepteur voluptate vlitey cillum dole.
+            - generic [ref=e348]:
+              - generic [ref=e349]: 
+              - generic [ref=e350]: 
+              - generic [ref=e351]: 
+              - generic [ref=e352]: 
+              - generic [ref=e353]: 
+            - generic [ref=e354]: 
+          - generic [ref=e359]:
+            - heading "Amanda Linsy" [level=4] [ref=e361]
+            - generic [ref=e362]: Tourist Visitor
+        - generic [ref=e365]:
+          - generic [ref=e366]:
+            - generic [ref=e367]: Veniam quis nostrud exercitation laboris nis aliquip sed conseq dolor repreh der luptate velit excepteur voluptate vlitey cillum dole.
+            - generic [ref=e368]:
+              - generic [ref=e369]: 
+              - generic [ref=e370]: 
+              - generic [ref=e371]: 
+              - generic [ref=e372]: 
+              - generic [ref=e373]: 
+            - generic [ref=e374]: 
+          - generic [ref=e379]:
+            - heading "William Everton" [level=4] [ref=e381]
+            - generic [ref=e382]: Tourist Visitor
+        - generic [ref=e385]:
+          - generic [ref=e386]:
+            - generic [ref=e387]: Veniam quis nostrud exercitation laboris nis aliquip sed conseq dolor repreh der luptate velit excepteur voluptate vlitey cillum dole.
+            - generic [ref=e388]:
+              - generic [ref=e389]: 
+              - generic [ref=e390]: 
+              - generic [ref=e391]: 
+              - generic [ref=e392]: 
+              - generic [ref=e393]: 
+            - generic [ref=e394]: 
+          - generic [ref=e399]:
+            - heading "Robert John" [level=4] [ref=e401]
+            - generic [ref=e402]: Tourist Visitor
+        - generic [ref=e405]:
+          - generic [ref=e406]:
+            - generic [ref=e407]: Veniam quis nostrud exercitation laboris nis aliquip sed conseq dolor repreh der luptate velit excepteur voluptate vlitey cillum dole.
+            - generic [ref=e408]:
+              - generic [ref=e409]: 
+              - generic [ref=e410]: 
+              - generic [ref=e411]: 
+              - generic [ref=e412]: 
+              - generic [ref=e413]: 
+            - generic [ref=e414]: 
+          - generic [ref=e419]:
+            - heading "Amanda Linsy" [level=4] [ref=e421]
+            - generic [ref=e422]: Tourist Visitor
+        - generic [ref=e425]:
+          - generic [ref=e426]:
+            - generic [ref=e427]: Veniam quis nostrud exercitation laboris nis aliquip sed conseq dolor repreh der luptate velit excepteur voluptate vlitey cillum dole.
+            - generic [ref=e428]:
+              - generic [ref=e429]: 
+              - generic [ref=e430]: 
+              - generic [ref=e431]: 
+              - generic [ref=e432]: 
+              - generic [ref=e433]: 
+            - generic [ref=e434]: 
+          - generic [ref=e439]:
+            - heading "William Everton" [level=4] [ref=e441]
+            - generic [ref=e442]: Tourist Visitor
+    - generic [ref=e445]:
+      - generic [ref=e446]:
+        - heading "For Suggestions & Complaints" [level=2] [ref=e447]
+        - generic [ref=e448]: Tempor incididunt ut labore et dolore magna aliqua. Ut minim veniay quis nostrud exercitation ullamco laboris nisi ut aliquip ex ela reprehenderit
+      - generic [ref=e449]:
+        - generic [ref=e451]:
+          - generic [ref=e452]: 
+          - heading "Call us" [level=5] [ref=e454]
+          - heading [level=4] [ref=e455]:
+            - link "852-610-5599" [ref=e456] [cursor=pointer]:
+              - /url: tel:8526105599
+        - generic [ref=e458]:
+          - generic [ref=e459]: 
+          - heading "Send Email" [level=5] [ref=e461]
+          - heading [level=4] [ref=e462]:
+            - link "mail@govern.net" [ref=e463] [cursor=pointer]:
+              - /url: mailto:mail@govern.net
+        - generic [ref=e465]:
+          - generic [ref=e466]: 
+          - heading "Emergency no." [level=5] [ref=e468]
+          - heading "9922" [level=4] [ref=e469]
+        - generic [ref=e471]:
+          - generic [ref=e472]: 
+          - heading "Office Hours" [level=5] [ref=e474]
+          - heading "0900am - 0600pm" [level=4] [ref=e475]
+    - generic [ref=e477]:
+      - generic [ref=e478]:
+        - generic [ref=e479]: Governlia
+        - generic [ref=e480]: City With Equity - Efficiency - Opportunity
+        - heading "News & Press Releases" [level=2] [ref=e481]
+      - generic [ref=e483]:
+        - generic [ref=e485]:
+          - generic [ref=e488]:
+            - link "" [ref=e492] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e494]:
+              - link "Tourists Guide" [ref=e496] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e497]:
+                - link "Recreation Programs From Watery Landscapes" [ref=e498] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e499]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e500]:
+                - listitem [ref=e501]:
+                  - generic [ref=e502]: 
+                  - text: City Admin
+                - listitem [ref=e503]:
+                  - generic [ref=e504]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e505]:
+                  - generic [ref=e506]: 
+                  - text: "68"
+          - generic [ref=e509]:
+            - link "" [ref=e513] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e515]:
+              - link "Public Awareness" [ref=e517] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e518]:
+                - link "Self-Guided Driving & Tours Walk Of Greater City" [ref=e519] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e520]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e521]:
+                - listitem [ref=e522]:
+                  - generic [ref=e523]: 
+                  - text: City Admin
+                - listitem [ref=e524]:
+                  - generic [ref=e525]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e526]:
+                  - generic [ref=e527]: 
+                  - text: "68"
+          - generic [ref=e530]:
+            - link "" [ref=e534] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e536]:
+              - link "Health & Fitness" [ref=e538] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e539]:
+                - link "Assistance For Homes And Properties Real Estate" [ref=e540] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e541]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e542]:
+                - listitem [ref=e543]:
+                  - generic [ref=e544]: 
+                  - text: City Admin
+                - listitem [ref=e545]:
+                  - generic [ref=e546]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e547]:
+                  - generic [ref=e548]: 
+                  - text: "68"
+          - generic [ref=e551]:
+            - link "" [ref=e555] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e557]:
+              - link "Health & Fitness" [ref=e559] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e560]:
+                - link "Long-Term Vision Of Health & Attractive Facility" [ref=e561] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e562]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e563]:
+                - listitem [ref=e564]:
+                  - generic [ref=e565]: 
+                  - text: City Admin
+                - listitem [ref=e566]:
+                  - generic [ref=e567]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e568]:
+                  - generic [ref=e569]: 
+                  - text: "68"
+          - generic [ref=e572]:
+            - link "" [ref=e576] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e578]:
+              - link "Tourists Guide" [ref=e580] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e581]:
+                - link "Recreation Programs From Watery Landscapes" [ref=e582] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e583]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e584]:
+                - listitem [ref=e585]:
+                  - generic [ref=e586]: 
+                  - text: City Admin
+                - listitem [ref=e587]:
+                  - generic [ref=e588]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e589]:
+                  - generic [ref=e590]: 
+                  - text: "68"
+          - generic [ref=e593]:
+            - link "" [ref=e597] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e599]:
+              - link "Public Awareness" [ref=e601] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e602]:
+                - link "Self-Guided Driving & Tours Walk Of Greater City" [ref=e603] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e604]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e605]:
+                - listitem [ref=e606]:
+                  - generic [ref=e607]: 
+                  - text: City Admin
+                - listitem [ref=e608]:
+                  - generic [ref=e609]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e610]:
+                  - generic [ref=e611]: 
+                  - text: "68"
+          - generic [ref=e614]:
+            - link "" [ref=e618] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e620]:
+              - link "Health & Fitness" [ref=e622] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e623]:
+                - link "Assistance For Homes And Properties Real Estate" [ref=e624] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e625]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e626]:
+                - listitem [ref=e627]:
+                  - generic [ref=e628]: 
+                  - text: City Admin
+                - listitem [ref=e629]:
+                  - generic [ref=e630]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e631]:
+                  - generic [ref=e632]: 
+                  - text: "68"
+          - generic [ref=e635]:
+            - link "" [ref=e639] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e641]:
+              - link "Health & Fitness" [ref=e643] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e644]:
+                - link "Long-Term Vision Of Health & Attractive Facility" [ref=e645] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e646]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e647]:
+                - listitem [ref=e648]:
+                  - generic [ref=e649]: 
+                  - text: City Admin
+                - listitem [ref=e650]:
+                  - generic [ref=e651]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e652]:
+                  - generic [ref=e653]: 
+                  - text: "68"
+          - generic [ref=e656]:
+            - link "" [ref=e660] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e662]:
+              - link "Tourists Guide" [ref=e664] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e665]:
+                - link "Recreation Programs From Watery Landscapes" [ref=e666] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e667]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e668]:
+                - listitem [ref=e669]:
+                  - generic [ref=e670]: 
+                  - text: City Admin
+                - listitem [ref=e671]:
+                  - generic [ref=e672]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e673]:
+                  - generic [ref=e674]: 
+                  - text: "68"
+          - generic [ref=e677]:
+            - link "" [ref=e681] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e683]:
+              - link "Public Awareness" [ref=e685] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e686]:
+                - link "Self-Guided Driving & Tours Walk Of Greater City" [ref=e687] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e688]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e689]:
+                - listitem [ref=e690]:
+                  - generic [ref=e691]: 
+                  - text: City Admin
+                - listitem [ref=e692]:
+                  - generic [ref=e693]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e694]:
+                  - generic [ref=e695]: 
+                  - text: "68"
+          - generic [ref=e698]:
+            - link "" [ref=e702] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e704]:
+              - link "Health & Fitness" [ref=e706] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e707]:
+                - link "Assistance For Homes And Properties Real Estate" [ref=e708] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e709]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e710]:
+                - listitem [ref=e711]:
+                  - generic [ref=e712]: 
+                  - text: City Admin
+                - listitem [ref=e713]:
+                  - generic [ref=e714]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e715]:
+                  - generic [ref=e716]: 
+                  - text: "68"
+          - generic [ref=e719]:
+            - link "" [ref=e723] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e725]:
+              - link "Health & Fitness" [ref=e727] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e728]:
+                - link "Long-Term Vision Of Health & Attractive Facility" [ref=e729] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e730]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e731]:
+                - listitem [ref=e732]:
+                  - generic [ref=e733]: 
+                  - text: City Admin
+                - listitem [ref=e734]:
+                  - generic [ref=e735]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e736]:
+                  - generic [ref=e737]: 
+                  - text: "68"
+          - generic [ref=e740]:
+            - link "" [ref=e744] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e746]:
+              - link "Tourists Guide" [ref=e748] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e749]:
+                - link "Recreation Programs From Watery Landscapes" [ref=e750] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e751]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e752]:
+                - listitem [ref=e753]:
+                  - generic [ref=e754]: 
+                  - text: City Admin
+                - listitem [ref=e755]:
+                  - generic [ref=e756]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e757]:
+                  - generic [ref=e758]: 
+                  - text: "68"
+          - generic [ref=e761]:
+            - link "" [ref=e765] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e767]:
+              - link "Public Awareness" [ref=e769] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e770]:
+                - link "Self-Guided Driving & Tours Walk Of Greater City" [ref=e771] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e772]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e773]:
+                - listitem [ref=e774]:
+                  - generic [ref=e775]: 
+                  - text: City Admin
+                - listitem [ref=e776]:
+                  - generic [ref=e777]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e778]:
+                  - generic [ref=e779]: 
+                  - text: "68"
+          - generic [ref=e782]:
+            - link "" [ref=e786] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e788]:
+              - link "Health & Fitness" [ref=e790] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e791]:
+                - link "Assistance For Homes And Properties Real Estate" [ref=e792] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e793]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e794]:
+                - listitem [ref=e795]:
+                  - generic [ref=e796]: 
+                  - text: City Admin
+                - listitem [ref=e797]:
+                  - generic [ref=e798]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e799]:
+                  - generic [ref=e800]: 
+                  - text: "68"
+          - generic [ref=e803]:
+            - link "" [ref=e807] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e809]:
+              - link "Health & Fitness" [ref=e811] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e812]:
+                - link "Long-Term Vision Of Health & Attractive Facility" [ref=e813] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e814]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e815]:
+                - listitem [ref=e816]:
+                  - generic [ref=e817]: 
+                  - text: City Admin
+                - listitem [ref=e818]:
+                  - generic [ref=e819]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e820]:
+                  - generic [ref=e821]: 
+                  - text: "68"
+          - generic [ref=e824]:
+            - link "" [ref=e828] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e830]:
+              - link "Tourists Guide" [ref=e832] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e833]:
+                - link "Recreation Programs From Watery Landscapes" [ref=e834] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e835]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e836]:
+                - listitem [ref=e837]:
+                  - generic [ref=e838]: 
+                  - text: City Admin
+                - listitem [ref=e839]:
+                  - generic [ref=e840]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e841]:
+                  - generic [ref=e842]: 
+                  - text: "68"
+          - generic [ref=e845]:
+            - link "" [ref=e849] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e851]:
+              - link "Public Awareness" [ref=e853] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e854]:
+                - link "Self-Guided Driving & Tours Walk Of Greater City" [ref=e855] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e856]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e857]:
+                - listitem [ref=e858]:
+                  - generic [ref=e859]: 
+                  - text: City Admin
+                - listitem [ref=e860]:
+                  - generic [ref=e861]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e862]:
+                  - generic [ref=e863]: 
+                  - text: "68"
+          - generic [ref=e866]:
+            - link "" [ref=e870] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e872]:
+              - link "Health & Fitness" [ref=e874] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e875]:
+                - link "Assistance For Homes And Properties Real Estate" [ref=e876] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e877]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e878]:
+                - listitem [ref=e879]:
+                  - generic [ref=e880]: 
+                  - text: City Admin
+                - listitem [ref=e881]:
+                  - generic [ref=e882]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e883]:
+                  - generic [ref=e884]: 
+                  - text: "68"
+          - generic [ref=e887]:
+            - link "" [ref=e891] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e893]:
+              - link "Health & Fitness" [ref=e895] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e896]:
+                - link "Long-Term Vision Of Health & Attractive Facility" [ref=e897] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e898]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e899]:
+                - listitem [ref=e900]:
+                  - generic [ref=e901]: 
+                  - text: City Admin
+                - listitem [ref=e902]:
+                  - generic [ref=e903]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e904]:
+                  - generic [ref=e905]: 
+                  - text: "68"
+          - generic [ref=e908]:
+            - link "" [ref=e912] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e914]:
+              - link "Tourists Guide" [ref=e916] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e917]:
+                - link "Recreation Programs From Watery Landscapes" [ref=e918] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e919]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e920]:
+                - listitem [ref=e921]:
+                  - generic [ref=e922]: 
+                  - text: City Admin
+                - listitem [ref=e923]:
+                  - generic [ref=e924]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e925]:
+                  - generic [ref=e926]: 
+                  - text: "68"
+          - generic [ref=e929]:
+            - link "" [ref=e933] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e935]:
+              - link "Public Awareness" [ref=e937] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e938]:
+                - link "Self-Guided Driving & Tours Walk Of Greater City" [ref=e939] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e940]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e941]:
+                - listitem [ref=e942]:
+                  - generic [ref=e943]: 
+                  - text: City Admin
+                - listitem [ref=e944]:
+                  - generic [ref=e945]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e946]:
+                  - generic [ref=e947]: 
+                  - text: "68"
+          - generic [ref=e950]:
+            - link "" [ref=e954] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e956]:
+              - link "Health & Fitness" [ref=e958] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e959]:
+                - link "Assistance For Homes And Properties Real Estate" [ref=e960] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e961]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e962]:
+                - listitem [ref=e963]:
+                  - generic [ref=e964]: 
+                  - text: City Admin
+                - listitem [ref=e965]:
+                  - generic [ref=e966]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e967]:
+                  - generic [ref=e968]: 
+                  - text: "68"
+          - generic [ref=e971]:
+            - link "" [ref=e975] [cursor=pointer]:
+              - /url: blog-details.html
+            - generic [ref=e977]:
+              - link "Health & Fitness" [ref=e979] [cursor=pointer]:
+                - /url: "#"
+              - heading [level=4] [ref=e980]:
+                - link "Long-Term Vision Of Health & Attractive Facility" [ref=e981] [cursor=pointer]:
+                  - /url: blog-details.html
+              - generic [ref=e982]: Dolore magna aliquat minim veniay quis nos exercitation ullamco laboris aliquip...
+              - list [ref=e983]:
+                - listitem [ref=e984]:
+                  - generic [ref=e985]: 
+                  - text: City Admin
+                - listitem [ref=e986]:
+                  - generic [ref=e987]: 
+                  - text: Sep 3, 2020
+                - listitem [ref=e988]:
+                  - generic [ref=e989]: 
+                  - text: "68"
+        - generic [ref=e990]:
+          - button [ref=e991] [cursor=pointer]
+          - button [ref=e992] [cursor=pointer]
+          - button [ref=e993] [cursor=pointer]
+          - button [ref=e994] [cursor=pointer]
+          - button [ref=e995] [cursor=pointer]
+          - button [ref=e996] [cursor=pointer]
+    - contentinfo [ref=e1032]:
+      - generic [ref=e1035]:
+        - link [ref=e1038] [cursor=pointer]:
+          - /url: index.html
+        - generic [ref=e1040]:
+          - heading "Signup For Newsletter" [level=4] [ref=e1041]
+          - generic [ref=e1044]:
+            - textbox [ref=e1045]:
+              - /placeholder: Email Address...
+            - button "" [ref=e1046] [cursor=pointer]
+      - generic [ref=e1050]:
+        - generic [ref=e1052]:
+          - heading "About Us" [level=3] [ref=e1053]
+          - generic [ref=e1054]: Adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+          - list [ref=e1055]:
+            - listitem [ref=e1056]:
+              - link "" [ref=e1057] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1059]:
+              - link "" [ref=e1060] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1062]:
+              - link "" [ref=e1063] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1065]:
+              - link "" [ref=e1066] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1068]:
+              - link "" [ref=e1069] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e1072]:
+          - heading "City Departments" [level=3] [ref=e1073]
+          - list [ref=e1075]:
+            - listitem [ref=e1076]:
+              - link "Business & Taxation " [ref=e1077] [cursor=pointer]:
+                - /url: business-taxation.html
+            - listitem [ref=e1078]:
+              - link "Law, Justice & Police " [ref=e1079] [cursor=pointer]:
+                - /url: law-justice.html
+            - listitem [ref=e1080]:
+              - link "Government & Elections " [ref=e1081] [cursor=pointer]:
+                - /url: government-election.html
+            - listitem [ref=e1082]:
+              - link "Pets & Wildlife Area " [ref=e1083] [cursor=pointer]:
+                - /url: pets-area.html
+            - listitem [ref=e1084]:
+              - link "Employment & Jobs " [ref=e1085] [cursor=pointer]:
+                - /url: employment-jo.html
+            - listitem [ref=e1086]:
+              - link "Real Estate & Buildings " [ref=e1087] [cursor=pointer]:
+                - /url: real-estate-building.html
+        - generic [ref=e1089]:
+          - heading "Useful Links" [level=3] [ref=e1090]
+          - list [ref=e1092]:
+            - listitem [ref=e1093]:
+              - link "Meet The Mayor " [ref=e1094] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1095]:
+              - link "Travel Advisory " [ref=e1096] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1097]:
+              - link "Hospitality Jobs " [ref=e1098] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1099]:
+              - link "Media Center " [ref=e1100] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1101]:
+              - link "City Attractions " [ref=e1102] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1103]:
+              - link "Town Hall Gallery " [ref=e1104] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e1106]:
+          - heading "Contact Us" [level=3] [ref=e1107]
+          - list [ref=e1109]:
+            - listitem [ref=e1110]:
+              - generic [ref=e1112]:
+                - strong [ref=e1113]: Visit Mayor Office
+                - text: 36 King Street, LaneWalk, Governlia 030204 - US
+            - listitem [ref=e1114]:
+              - generic [ref=e1116]:
+                - strong [ref=e1117]: Phone No.
+                - link "+ 1 (345) 206 7849" [ref=e1118] [cursor=pointer]:
+                  - /url: tel:+1(345)2067849
+            - listitem [ref=e1119]:
+              - generic [ref=e1121]:
+                - strong [ref=e1122]: Email
+                - link "munciple@example.net" [ref=e1123] [cursor=pointer]:
+                  - /url: mailto:munciple@example.net
+      - generic [ref=e1128]:
+        - text: © 1995-2021
+        - link "GOVERNLIA" [ref=e1129] [cursor=pointer]:
+          - /url: "#"
+        - text: "- The City Govt All rights reserved."
+  - text: 

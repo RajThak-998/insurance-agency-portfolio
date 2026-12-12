@@ -39,9 +39,9 @@ export default function Contact() {
 
           <h2 className="text-3xl sm:text-4xl lg:text-[50px] lg:leading-[56px] font-normal tracking-tight text-white">
             <strong className="font-bold block sm:inline">
-              Deploy a Field Investigation{' '}
+              Deploy Field Fact Finding{' '}
             </strong>
-            <span>Mandate Across Uttar Pradesh</span>
+            <span>Across India</span>
           </h2>
 
           <p className="text-base text-white/80 leading-relaxed max-w-2xl mx-auto">
@@ -168,7 +168,7 @@ export default function Contact() {
               </div>
               <div>
                 <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-primary dark:text-primary-on-dark">
-                  Statutory ROC Address
+                  Statutory Address
                 </div>
                 <h3 className="text-xl font-bold text-ink dark:text-ink-dark">
                   {COMPANY_INFO.contact.registeredOffice.title}
@@ -183,7 +183,7 @@ export default function Contact() {
               {COMPANY_INFO.contact.registeredOffice.pincode}
             </p>
             <div className="text-xs font-mono text-ink-subtle dark:text-ink-subtle-dark">
-              CIN: {COMPANY_INFO.cin} • {COMPANY_INFO.roc}
+              CIN: {COMPANY_INFO.cin}
             </div>
           </div>
         </div>

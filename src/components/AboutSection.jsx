@@ -17,7 +17,7 @@ export default function AboutSection() {
         <SectionHeading
           watermark="Autocratic"
           eyebrow="Institutional Identity & Heritage"
-          title="Evidentiary Precision Across Uttar Pradesh"
+          title="Evidentiary Precision Across India"
         />
 
         <div className="mt-12 lg:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
@@ -29,7 +29,7 @@ export default function AboutSection() {
             </h3>
 
             <p className="text-base text-ink-muted dark:text-ink-muted-dark leading-[1.7]">
-              Incorporated on <strong className="text-ink dark:text-ink-dark">{COMPANY_INFO.incorporationDate}</strong> ({COMPANY_INFO.roc}) and rooted in the operations of {COMPANY_INFO.sisterConcern}, we safeguard general, life, and health insurers against claim leakage with {COMPANY_INFO.annualRevenueScale} annual operational scale.
+              Incorporated on <strong className="text-ink dark:text-ink-dark">{COMPANY_INFO.incorporationDate}</strong> and rooted in the operations of {COMPANY_INFO.sisterConcern}, we safeguard general, life, and health insurers against claim leakage across India.
             </p>
 
             {/* 4 Arrowed Pillars */}
@@ -48,27 +48,7 @@ export default function AboutSection() {
               ))}
             </ul>
 
-            {/* Statutory Capital Summary */}
-            <div className="grid grid-cols-2 gap-4 pt-2 text-xs font-mono">
-              <div className="p-3 bg-surface-subtle dark:bg-surface-card-dark border border-border dark:border-border-dark">
-                <span className="block text-ink-muted dark:text-ink-muted-dark uppercase">
-                  Authorized Capital
-                </span>
-                <span className="text-sm font-bold text-ink dark:text-ink-dark">
-                  {COMPANY_INFO.authorizedCapital}
-                </span>
-              </div>
-              <div className="p-3 bg-surface-subtle dark:bg-surface-card-dark border border-border dark:border-border-dark">
-                <span className="block text-ink-muted dark:text-ink-muted-dark uppercase">
-                  Paid-Up Capital
-                </span>
-                <span className="text-sm font-bold text-ink dark:text-ink-dark">
-                  {COMPANY_INFO.paidUpCapital}
-                </span>
-              </div>
-            </div>
-
-            {/* Bottom Hairline & 3 Circular Quick-Action Icons */}
+            {/* Bottom Hairline & Quick-Action Icons */}
             <div className="pt-5 border-t border-border dark:border-border-dark flex flex-wrap items-center justify-between gap-4">
               <span className="text-sm font-bold text-ink dark:text-ink-dark max-w-[210px] leading-snug">
                 For Mandates, Escalations or Desk Inquiries
@@ -96,13 +76,13 @@ export default function AboutSection() {
             </div>
           </div>
 
-          {/* Right Column: Governlia 3-Photo Asymmetric Collage */}
+          {/* Right Column: Governlia 3-Photo Asymmetric Collage with Hover Effects */}
           <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="space-y-4">
               {ABOUT_GALLERY.slice(0, 2).map((photo) => (
                 <div
                   key={photo.src}
-                  className="overflow-hidden border border-border dark:border-border-dark bg-surface-subtle dark:bg-surface-card-dark aspect-[29/25]"
+                  className="group relative overflow-hidden border border-border dark:border-border-dark hover:border-primary dark:hover:border-primary bg-surface-subtle dark:bg-surface-card-dark shadow-governlia-card dark:shadow-governlia-card-dark aspect-[29/25] transition-colors duration-300"
                 >
                   <img
                     src={photo.src}
@@ -111,14 +91,27 @@ export default function AboutSection() {
                     height={photo.height}
                     loading="lazy"
                     decoding="async"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover transition-transform duration-700 ease-governlia group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                   />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent opacity-75 group-hover:opacity-95 transition-opacity duration-300"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 p-3.5"
+                  >
+                    <span className="block w-6 h-0.5 bg-primary mb-1.5 transition-all duration-300 group-hover:w-10" />
+                    <span className="block text-[11px] font-bold uppercase tracking-wider text-white">
+                      {photo.label}
+                    </span>
+                  </div>
                 </div>
               ))}
             </div>
 
             {ABOUT_GALLERY[2] && (
-              <div className="overflow-hidden border border-border dark:border-border-dark bg-surface-subtle dark:bg-surface-card-dark aspect-[29/25] sm:aspect-auto sm:h-full">
+              <div className="group relative overflow-hidden border border-border dark:border-border-dark hover:border-primary dark:hover:border-primary bg-surface-subtle dark:bg-surface-card-dark shadow-governlia-card dark:shadow-governlia-card-dark aspect-[29/25] sm:aspect-auto sm:h-full transition-colors duration-300">
                 <img
                   src={ABOUT_GALLERY[2].src}
                   alt={ABOUT_GALLERY[2].alt}
@@ -126,8 +119,21 @@ export default function AboutSection() {
                   height={ABOUT_GALLERY[2].height}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover transition-transform duration-700 ease-governlia group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                 />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent opacity-75 group-hover:opacity-95 transition-opacity duration-300"
+                />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 p-4"
+                >
+                  <span className="block w-6 h-0.5 bg-primary mb-1.5 transition-all duration-300 group-hover:w-10" />
+                  <span className="block text-[11px] font-bold uppercase tracking-wider text-white">
+                    {ABOUT_GALLERY[2].label}
+                  </span>
+                </div>
               </div>
             )}
           </div>

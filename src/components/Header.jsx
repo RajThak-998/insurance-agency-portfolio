@@ -46,7 +46,7 @@ export default function Header() {
 
   // Active-section highlighting via IntersectionObserver
   useEffect(() => {
-    const sectionIds = ['about', 'services', 'leadership', 'coverage', 'track-record', 'contact'];
+    const sectionIds = ['about', 'services', 'coverage', 'track-record', 'contact'];
     const targets = sectionIds
       .map((id) => document.getElementById(id))
       .filter(Boolean);
@@ -199,12 +199,6 @@ export default function Header() {
               <span className="font-bold uppercase tracking-wider text-primary-on-dark">CIN</span>
               <span className="font-mono text-white/90">{COMPANY_INFO.cin}</span>
             </span>
-            <span className="hidden sm:inline text-white/25" aria-hidden="true">|</span>
-            <span className="hidden sm:inline text-white/75">{COMPANY_INFO.roc}</span>
-            <span className="hidden lg:inline text-white/25" aria-hidden="true">|</span>
-            <span className="hidden lg:inline text-white/75">
-              75 Districts • Uttar Pradesh
-            </span>
           </div>
 
           <div className="flex items-center gap-x-5">
@@ -228,11 +222,10 @@ export default function Header() {
       {/* Main Sticky Navigation Bar */}
       <nav
         aria-label="Primary navigation"
-        className={`w-full transition-all duration-200 border-b ${
-          isScrolled
-            ? 'bg-surface-canvas/95 dark:bg-surface-topbar/95 backdrop-blur-md border-border dark:border-border-dark shadow-sticky-header'
-            : 'bg-surface-canvas dark:bg-surface-topbar border-border dark:border-border-dark'
-        }`}
+        className={`w-full transition-all duration-200 border-b ${isScrolled
+          ? 'bg-surface-canvas/95 dark:bg-surface-topbar/95 backdrop-blur-md border-border dark:border-border-dark shadow-sticky-header'
+          : 'bg-surface-canvas dark:bg-surface-topbar border-border dark:border-border-dark'
+          }`}
       >
         <Container className="flex items-center justify-between gap-4 h-[72px] xl:h-[80px]">
           {/* Company Logo */}
@@ -268,11 +261,10 @@ export default function Header() {
                           setActiveSection(item.id);
                           setOpenDropdown(null);
                         }}
-                        className={`relative py-2 text-[15px] font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
-                          isActive
-                            ? 'text-primary dark:text-primary-on-dark font-bold'
-                            : 'text-ink dark:text-ink-dark hover:text-primary dark:hover:text-primary-on-dark'
-                        }`}
+                        className={`relative py-2 text-[15px] font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${isActive
+                          ? 'text-primary dark:text-primary-on-dark font-bold'
+                          : 'text-ink dark:text-ink-dark hover:text-primary dark:hover:text-primary-on-dark'
+                          }`}
                       >
                         {item.label}
                         {isActive && (
@@ -293,9 +285,8 @@ export default function Header() {
                         className="p-1 text-ink-muted dark:text-ink-muted-dark hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                       >
                         <ChevronDown
-                          className={`w-4 h-4 transition-transform duration-200 ${
-                            isOpen ? 'rotate-180 text-primary' : ''
-                          }`}
+                          className={`w-4 h-4 transition-transform duration-200 ${isOpen ? 'rotate-180 text-primary' : ''
+                            }`}
                           aria-hidden="true"
                         />
                       </button>
@@ -342,11 +333,10 @@ export default function Header() {
                   <a
                     href={item.href}
                     onClick={() => setActiveSection(item.id)}
-                    className={`relative py-2 text-[15px] font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
-                      isActive
-                        ? 'text-primary dark:text-primary-on-dark font-bold'
-                        : 'text-ink dark:text-ink-dark hover:text-primary dark:hover:text-primary-on-dark'
-                    }`}
+                    className={`relative py-2 text-[15px] font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${isActive
+                      ? 'text-primary dark:text-primary-on-dark font-bold'
+                      : 'text-ink dark:text-ink-dark hover:text-primary dark:hover:text-primary-on-dark'
+                      }`}
                   >
                     {item.label}
                     {isActive && (
@@ -446,9 +436,8 @@ export default function Header() {
                             setActiveSection(item.id);
                             setMobileMenuOpen(false);
                           }}
-                          className={`py-3 text-base font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
-                            isActive ? 'text-primary-on-dark font-bold' : 'text-white hover:text-primary-on-dark'
-                          }`}
+                          className={`py-3 text-base font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${isActive ? 'text-primary-on-dark font-bold' : 'text-white hover:text-primary-on-dark'
+                            }`}
                         >
                           {item.label}
                         </a>
@@ -460,9 +449,8 @@ export default function Header() {
                           className="p-2 text-white/70 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                         >
                           <ChevronDown
-                            className={`w-4 h-4 transition-transform ${
-                              mobileServicesOpen ? 'rotate-180 text-primary' : ''
-                            }`}
+                            className={`w-4 h-4 transition-transform ${mobileServicesOpen ? 'rotate-180 text-primary' : ''
+                              }`}
                             aria-hidden="true"
                           />
                         </button>
@@ -497,9 +485,8 @@ export default function Header() {
                       setActiveSection(item.id);
                       setMobileMenuOpen(false);
                     }}
-                    className={`block py-3 border-b border-white/10 text-base font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
-                      isActive ? 'text-primary-on-dark font-bold' : 'text-white hover:text-primary-on-dark'
-                    }`}
+                    className={`block py-3 border-b border-white/10 text-base font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${isActive ? 'text-primary-on-dark font-bold' : 'text-white hover:text-primary-on-dark'
+                      }`}
                   >
                     {item.label}
                   </a>
